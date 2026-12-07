@@ -359,9 +359,9 @@ On my attacker machine, I changed the permissions of the private key.
 Next, I attempted to gain root access through SSH.
 
 **Attacker Terminal:**
-
-``` text
 ![](images/15.png)
+``` text
+
 ┌──(iamwhoiam㉿stp369)-[~/HTBlinuxMedium/tenet]
 └─$ ssh -i id_rsa root@10.129.99.42
 ```
