@@ -302,6 +302,7 @@ to locate the root flag.
 ``` bash
 root@cronos:/tmp# ls /root
 ```
+![](images/12.png)
 
 We displayed the contents of the root flag:
 
