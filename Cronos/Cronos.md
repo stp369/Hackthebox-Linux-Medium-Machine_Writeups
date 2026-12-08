@@ -358,8 +358,4 @@ vulnerabilities.
 
 ------------------------------------------------------------------------
 
-**Technical note:** The original Cronos machine was retired in 2017,
-while PwnKit (CVE-2021-4034) was disclosed in 2021. Verify that this
-privilege-escalation method actually works on your target before
-treating it as the confirmed path. The actual flag values were not
-provided in the source material.
+
