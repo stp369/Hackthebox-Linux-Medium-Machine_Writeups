@@ -74,7 +74,7 @@ admin.forge.htb
 ```
 
 Added it to `/etc/hosts`:
-![](images/6.png)
+
 ``` bash
 echo "10.129.6.252 admin.forge.htb" | sudo tee -a /etc/hosts
 ```
