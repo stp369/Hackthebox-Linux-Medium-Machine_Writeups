@@ -92,7 +92,24 @@ curl http://forge.htb/uploads/KqjsoSbHqbBGdQ8pblME
 The page displayed:
 
 ``` text
-Welcome Admins!
+<html>
+<head>
+    <title>Admin Portal</title>
+</head>
+<body>
+    <link rel="stylesheet" type="text/css" href="/static/css/main.css">
+    <header>
+            <nav>
+                <h1 class=""><a href="/">Portal home</a></h1>
+                <h1 class="align-right margin-right"><a href="/announcements">Announcements</a></h1>
+                <h1 class="align-right"><a href="/upload">Upload image</a></h1>
+            </nav>
+    </header>
+    <br><br><br><br>
+    <br><br><br><br>
+    <center><h1>Welcome Admins!</h1></center>
+</body>
+</html>
 ```
 
 Tried accessing the admin announcements endpoint directly:
