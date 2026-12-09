@@ -58,7 +58,7 @@ Used WFuzz to discover virtual hosts:
 wfuzz -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt \
 -H "Host: FUZZ.forge.htb" --sc 200 10.129.6.252
 ```
-![](images/4.png)
+
 
 ### Result
 
