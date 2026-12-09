@@ -258,7 +258,7 @@ DBPassword=bloooarskybluh
 ```
 
 ## 9. MariaDB Privilege Escalation --- CVE-2021-27928
-![](images/24.png)
+
 Checked the installed MariaDB version:
 
 ``` bash
