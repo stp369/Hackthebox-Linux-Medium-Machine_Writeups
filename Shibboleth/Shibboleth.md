@@ -219,7 +219,7 @@ cat user.txt
 
 Downloaded `linpeas.sh` from the attacker machine. On the attacker
 machine, the file was served over HTTP:
-
+![](images/21.png)
 ``` bash
 ┌─[iamwhoiam@stp369]─[~]
 └──╼ $python3 -m http.server
