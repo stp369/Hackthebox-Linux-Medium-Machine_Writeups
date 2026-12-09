@@ -72,7 +72,7 @@ Discovered virtual host:
 ``` text
 admin.forge.htb
 ```
-![](images/5.png)
+
 Added it to `/etc/hosts`:
 ![](images/6.png)
 ``` bash
