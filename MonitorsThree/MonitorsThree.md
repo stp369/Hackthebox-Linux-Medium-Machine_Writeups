@@ -429,6 +429,9 @@ var noncedpwd = CryptoJS.SHA256(
 console.log(noncedpwd);
 1qmOw4bN0V4RdIiqUc2N+HE9ro/mffTRQstEIXXxk84=
 ```
+```
+change the password to 1qmOw4bN0V4RdIiqUc2N+HE9ro/mffTRQstEIXXxk84= 
+```
 ![](images/46.png)
 The nonce value must be based on the nonce from the intercepted login response. I then used the generated value in the intercepted login request, URL-encoding the required characters before forwarding the request.
 
