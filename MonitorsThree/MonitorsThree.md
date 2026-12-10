@@ -415,7 +415,6 @@ Next, I intercepted the Duplicati login request using Burp Suite and examined th
 ![](images/27.png)
 ![](images/28.png)
 ![](images/29.png)
-![](images/46.png)
 I used the following JavaScript in the Firefox developer console with CryptoJS:
 
 ```javascript
@@ -428,8 +427,9 @@ var noncedpwd = CryptoJS.SHA256(
 ).toString(CryptoJS.enc.Base64);
 
 console.log(noncedpwd);
+1qmOw4bN0V4RdIiqUc2N+HE9ro/mffTRQstEIXXxk84=
 ```
-
+![](images/46.png)
 The nonce value must be based on the nonce from the intercepted login response. I then used the generated value in the intercepted login request, URL-encoding the required characters before forwarding the request.
 
 After completing the process, I gained access to the Duplicati web console.
