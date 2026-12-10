@@ -244,13 +244,13 @@ The output contained the password hashes for the Cacti accounts, including `admi
 
 ## 6. Cracking Marcus's Password
 
-I copied Marcus's password hash and saved it in a file named `cacti_hashes`.
+I copied Marcus's password hash and saved it in a file named `hash`.
 
 I used Hashcat with mode `3200`, which is used for bcrypt hashes.
 ![](images/19.png)
 ```bash
 ┌─[iamwhoiam@stp369]─[~/MonitorsThree]
-└──╼ $ hashcat cacti_hashes -m 3200 --user /opt/SecLists/Passwords/Leaked-Databases/rockyou.txt
+└──╼ $ hashcat hash -m 3200 --user /opt/SecLists/Passwords/Leaked-Databases/rockyou.txt
 ```
 
 Hashcat recovered Marcus's password:
