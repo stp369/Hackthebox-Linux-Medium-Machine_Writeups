@@ -413,8 +413,8 @@ The resulting hexadecimal value was:
 Next, I intercepted the Duplicati login request using Burp Suite and examined the nonce returned by the server.
 ![](images/26.png)
 ![](images/27.png)
-![](images/29.png)
 ![](images/28.png)
+![](images/29.png)
 ![](images/46.png)
 I used the following JavaScript in the Firefox developer console with CryptoJS:
 
