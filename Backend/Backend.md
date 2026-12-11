@@ -457,20 +457,7 @@ The `sub` claim identifies the user associated with the token.
 ## 6.2 Modifying JWT Claims
 ![](images/26.png)
 ![](images/27.png)
-Using jwt_tool's interactive mode, the `sub` value can be modified from `1` to `2`.
 
-The modified payload becomes:
-
-```json
-{
-  "type": "access_token",
-  "exp": 1797681511,
-  "iat": 1796990311,
-  "sub": 2,
-  "is_superuser": true,
-  "guid": "36c2e94a-4271-4259-93bf-c96ad5948284"
-}
-```
 
 Since the signing secret is known, jwt_tool can generate a new HS256 signature.
 
