@@ -1,5 +1,6 @@
 
 # Hack The Box – Backend Writeup
+![](images/001.png)
 **Platform:** Hack The Box  
 **Machine:** Backend  
 **Difficulty:** Medium  
