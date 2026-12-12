@@ -502,8 +502,12 @@ Connection to 192.168.0.1 69 port [udp/tftp] succeeded!
 ```
 
 I discovered a TFTP service running on UDP port 69.
-Scheduled Cron Jobs
+
+
+I discovered Scheduled Cron Jobs.
+
 ![](images/30.png)
+
 - Inspected crontab 
 - Identified standard system cron jobs.
 - Found two unusual root-level scheduled tasks:
