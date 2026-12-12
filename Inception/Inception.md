@@ -541,8 +541,10 @@ Next, I created the reverse shell script:
 root@Inception:/dev/shm# vi stp369.sh
 ```
 
-Script content:
+
 ![](images/32.png)
+
+Script content:
 ```bash
 #!/bin/bash
 
