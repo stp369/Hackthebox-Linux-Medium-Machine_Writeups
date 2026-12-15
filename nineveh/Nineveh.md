@@ -214,11 +214,11 @@ received a reverse shell.
 www-data@nineveh:/var/www/html/department$
 ```
 
+![](images/20.png)
 
-![](images/23.png)
 ## 7. Capturing the User Flag
 
-![](images/20.png)
+![](images/23.png)
 ![](images/21.png)
 
 **User flag:**
