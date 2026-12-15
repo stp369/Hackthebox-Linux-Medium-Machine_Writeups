@@ -331,9 +331,9 @@ machine and fixed its permissions.
 ```
 ─[✗]─[iamwhoiam@stp369]─[~]
 └──╼ $for i in 571 290 911; do
-    nmap -Pn --host-timeout 100 --max-retries 0 -p "$i" 10.129.80.219done
+    nmap -Pn --host-timeout 100 --max-retries 0 -p "$i" 10.129.80.19 done
 Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-15 12:45 IST
-Warning: 10.129.80.28 giving up on port because retransmission cap hit (0).
+Warning: 10.129.80.19 giving up on port because retransmission cap hit (0).
 Nmap scan report for nineveh.htb (10.129.80.28)
 Host is up.
 
@@ -342,7 +342,7 @@ PORT    STATE    SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 1.09 seconds
 Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-15 12:45 IST
-Warning: 10.129.80.28 giving up on port because retransmission cap hit (0).
+Warning: 10.129.80.19 giving up on port because retransmission cap hit (0).
 Nmap scan report for nineveh.htb (10.129.80.28)
 Host is up.
 
@@ -351,8 +351,8 @@ PORT    STATE    SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 1.09 seconds
 Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-15 12:45 IST
-Warning: 10.129.80.28 giving up on port because retransmission cap hit (0).
-Nmap scan report for nineveh.htb (10.129.80.28)
+Warning: 10.129.80.19 giving up on port because retransmission cap hit (0).
+Nmap scan report for nineveh.htb (10.129.80.19)
 Host is up.
 
 PORT    STATE    SERVICE
