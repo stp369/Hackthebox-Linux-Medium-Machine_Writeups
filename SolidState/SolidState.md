@@ -307,4 +307,3 @@ ecf3a5a44f00c4ac4904034741a1c5c0
 
 ---
 
-*Writeup based on a personal lab run (`iamwhoiam@stp369`) against the retired HackTheBox machine "Solid State".*
